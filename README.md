@@ -1,1 +1,1 @@
-Colabration repository with friend.
+Colabration repository
